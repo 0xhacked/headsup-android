@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.headsup.posture.PostureSessionTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-05-12T22:41:27.717Z" hostname="LAPTOP-ULNJV1UO" time="0.006">
+  <properties/>
+  <testcase name="correct posture immediately — no vibrate, no sound()" classname="com.headsup.posture.PostureSessionTest" time="0.002"/>
+  <testcase name="incorrect for 3s — vibrate yes, sound no()" classname="com.headsup.posture.PostureSessionTest" time="0.001"/>
+  <testcase name="transition flag flips on position change()" classname="com.headsup.posture.PostureSessionTest" time="0.001"/>
+  <testcase name="incorrect for 2s — neither vibrate nor sound (grace period)()" classname="com.headsup.posture.PostureSessionTest" time="0.001"/>
+  <testcase name="incorrect for 6s — both vibrate and sound()" classname="com.headsup.posture.PostureSessionTest" time="0.0"/>
+  <testcase name="recovery after one tick of correct keeps lastPositive fresh()" classname="com.headsup.posture.PostureSessionTest" time="0.001"/>
+  <testcase name="correct after long incorrect — alerts cleared()" classname="com.headsup.posture.PostureSessionTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

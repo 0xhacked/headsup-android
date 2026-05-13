@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.headsup.app-debug-62:/xml_backup_rules.xml.flat",
+        "source": "com.headsup.app-main-64:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.headsup.app-debug-62:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.headsup.app-main-64:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.headsup.app-debug-62:/drawable_ic_notification.xml.flat",
+        "source": "com.headsup.app-main-64:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "com.headsup.app-debug-62:/raw_siren.mp3.flat",
+        "source": "com.headsup.app-main-64:/raw/siren.mp3"
+    },
+    {
+        "merged": "com.headsup.app-debug-62:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.headsup.app-main-64:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.headsup.app-debug-62:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.headsup.app-main-64:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.headsup.app-debug-62:/xml_data_extraction_rules.xml.flat",
+        "source": "com.headsup.app-main-64:/xml/data_extraction_rules.xml"
+    }
+]
