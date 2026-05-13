@@ -1,1 +1,0 @@
--keep,allowobfuscation,allowshrinking class com.headsup.ui.home.HomeViewModel
